@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8" />
+    <title>Labb 2 - Grupp 44</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Valfri enkel styling -->
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        main {
+            max-width: 600px;
+            margin: 40px auto;
+            background-color: #ffffff;
+            padding: 20px 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .form-row {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+            gap: 10px;
+        }
+
+        label {
+            min-width: 80px;
+        }
+
+        .textfield {
+            flex: 1;
+            padding: 6px 8px;
+        }
+
+        .checkbox {
+            width: 18px;
+            height: 18px;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 8px 16px;
+            cursor: pointer;
+        }
+
+        #outputDiv {
+            margin-top: 20px;
+            padding: 10px;
+            min-height: 40px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+    </style>
+
+    <!-- Länka till extern JS-fil -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>Labb 2 - Grupp 44</h1>
+
+        <!-- Input 1: color -->
+        <div class="form-row">
+            <label for="color">Färg</label>
+            <input
+                type="text"
+                name="color"
+                id="color"
+                class="textfield"
+                placeholder="t.ex. red eller #ff0000"
+            />
+        </div>
+
+        <!-- Input 2: content -->
+        <div class="form-row">
+            <label for="content">Innehåll</label>
+            <input
+                type="text"
+                name="content"
+                id="content"
+                class="textfield"
+                placeholder="Text som ska visas i rutan"
+            />
+        </div>
+
+        <!-- Input 3: checkbox divStyle -->
+        <div class="form-row">
+            <label for="divStyle">Stil på box</label>
+            <input
+                type="checkbox"
+                name="divStyle"
+                id="divStyle"
+                class="checkbox"
+            />
+        </div>
+
+        <!-- Knapp -->
+        <div class="form-row">
+            <button id="removeDivBtn">Ta bort</button>
+        </div>
+
+        <!-- Div-elementet (till en början tomt) -->
+        <div id="outputDiv"></div>
+    </main>
+</body>
+</html>
